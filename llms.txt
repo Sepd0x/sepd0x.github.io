@@ -1,4 +1,4 @@
-# CS2 IP Changer
+# Pickroute (formerly CS2 IP Changer)
 
 > Free Windows app (Windows 10 and 11, 64-bit) for Counter-Strike 2 that routes CS2 and Steam through a phone's mobile data (Android or iPhone), so community servers see the carrier's IP and not the player's home IP. It also has a CS2 server picker (matchmaking region picker), a Steam account switcher, a CS2 config manager and a Steam profile editor. It is not a VPN and does not touch the game process, its memory or its program files.
 
