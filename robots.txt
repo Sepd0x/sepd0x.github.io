@@ -3,5 +3,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sepd0x.github.io/sitemap.xml
-Sitemap: https://sepd0x.github.io/cs2-ip-changer/sitemap.xml
-Sitemap: https://sepd0x.github.io/cs2-ip-changer/sitemap.txt
+Sitemap: https://sepd0x.github.io/pickroute/sitemap.xml
+Sitemap: https://sepd0x.github.io/pickroute/sitemap.txt

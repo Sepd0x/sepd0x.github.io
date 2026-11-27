@@ -1,0 +1,4 @@
+# Pickroute (formerly CS2 IP Changer)
+
+This address moved. The website is now https://sepd0x.github.io/pickroute/ and the summary for language models is https://sepd0x.github.io/pickroute/llms.txt
+The repository is https://github.com/Sepd0x/pickroute (formerly Sepd0x/cs2-ip-changer).

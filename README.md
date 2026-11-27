@@ -1,3 +1,3 @@
 # sepd0x.github.io
 
-The root of this domain, so search engines show the name and icon of [Pickroute](https://sepd0x.github.io/cs2-ip-changer/). The site itself lives in [Sepd0x/cs2-ip-changer](https://github.com/Sepd0x/cs2-ip-changer).
+The root of this domain, so search engines show the name and icon of [Pickroute](https://sepd0x.github.io/pickroute/). The site itself lives in [Sepd0x/pickroute](https://github.com/Sepd0x/pickroute).
